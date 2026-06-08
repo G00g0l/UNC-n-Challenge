@@ -24,8 +24,8 @@ To eliminate any variant of Berry's Paradox and resolve previous model-theoretic
    This bounds any linguistic self-reference, making the domain completely well-defined.
 
 2. **Model-Theoretic Bound:** The scaling function $F(n)$ operates over Infinite Time Turing Machines (ITTMs) and is strictly bounded by:
-   $$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-definable in } L_{\kappa_0} \}$$
-   Where $\kappa_0$ is an unconditionally regular inaccessible cardinal, ensuring $\text{cf}(\kappa_0) = \kappa_0 > \omega$.
+$$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-definable in } L_{\Sigma_0} \}$$
+
 
 ---
 
