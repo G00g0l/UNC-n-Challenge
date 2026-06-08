@@ -2,7 +2,7 @@
 # 🏆 The 29-Day Googology Challenge: Can You Beat UNC(n)?
 
 **Tournament Timeline:** June 8, 2026 — July 7, 2026 (29 Days)  
-**Host:** HyperOperator  
+**Host:** G00g0l  
 
 ---
 
