@@ -33,7 +33,8 @@ $$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-def
 
 * **Framework:** All competing functions must be fully formalizable under standard ZFC axioms.
 * **No Informal Oracles:** Any system relying on ambiguous language definitions or loose oracle sizes will be disqualified to prevent logical self-reference.
-* **Proof of Growth:** Submissions must include a brief mathematical justification or proof of their ordinal bounds to demonstrate they dominate the $\Delta_1^1$-definable limits of $L_{\kappa_0}$.
+* **Proof of Growth:** Submissions must include a brief mathematical justification or proof of their ordinal bounds to demonstrate they dominate the $\Delta_1^1$-definable limits of $L_{\Sigma_0}$.
+
 
 ---
 
