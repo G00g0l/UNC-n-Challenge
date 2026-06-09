@@ -35,6 +35,11 @@ $$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-def
 * **No Informal Oracles:** Any system relying on ambiguous language definitions or loose oracle sizes will be disqualified to prevent logical self-reference.
 * **Proof of Growth:** Submissions must include a brief mathematical justification or proof of their ordinal bounds to demonstrate they dominate the $\Delta_1^1$-definable limits of $L_{\Sigma_0}$.
 
+## ⏰ Tournament Deadline & Finesse
+
+- **Official End Time:** July 7, 2026, at strictly **23:59:59 UTC**. 
+- **The Timestamp Rule:** Any submission with a GitHub metadata timestamp of `2026-07-08T00:00:00Z` or later will be automatically disqualified. No exceptions.
+- **Tie-Breaking:** If two or more valid submissions achieve the exact same ordinal growth bound, the absolute winner will be determined by whoever opened their GitHub Issue first, down to the millisecond.
 
 ---
 
