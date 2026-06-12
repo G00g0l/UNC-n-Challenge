@@ -17,13 +17,11 @@ If no submission surpasses the growth hierarchy of UNC(n) within 29 days, **UNC(
 
 ## 📐 The Baseline: UNC(n) Formal Definition
 
-To eliminate any variant of Berry's Paradox and resolve previous model-theoretic ambiguities, the benchmark is defined via **Gödel's Constructible Hierarchy ($L$)**:
+To eliminate any variant of Berry's Paradox and resolve previous model-theoretic ambiguities, the benchmark is defined via **Gödel's Constructible Hierarchy ( $L$ )**:
 
-1. **Domain Restriction:** The evaluation stages are strictly restricted to a countable stable ordinal $\alpha$ such that:
-   $$L_{\alpha} \prec_{\Sigma_1} L_{\omega_1^{CK}}$$
-   This bounds any linguistic self-reference, making the domain completely well-defined.
+1. **Domain Restriction:** The evaluation stages are strictly restricted to a countable stable ordinal $\alpha$ such that: $$L_{\alpha} \prec_{\Sigma_1} L_{\omega_1^{CK}}$$ This bounds any linguistic self-reference, making the domain completely well-defined.
 
-$$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-definable in } L_{\Sigma_0} \}$$
+2. **Model-Theoretic Bound:** The scaling function $F(n)$ operates over Infinite Time Turing Machines (ITTMs) and is strictly bounded by:
 
 
 ---
