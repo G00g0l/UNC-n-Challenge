@@ -22,6 +22,7 @@ To eliminate any variant of Berry's Paradox and resolve previous model-theoretic
 1. **Domain Restriction:** The evaluation stages are strictly restricted to a countable stable ordinal $\alpha$ such that: $$L_{\alpha} \prec_{\Sigma_1} L_{\omega_1^{CK}}$$ This bounds any linguistic self-reference, making the domain completely well-defined.
 
 2. **Model-Theoretic Bound:** The scaling function $F(n)$ operates over Infinite Time Turing Machines (ITTMs) and is strictly bounded by:
+$$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-definable in } L_{\Sigma_0} \}$$
 
 
 ---
