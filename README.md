@@ -43,4 +43,4 @@ $$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-def
 
 ## 📩 How to Submit
 Since I cannot use the Fandom mainspace, all entries must be submitted through this repository. 
-To enter the challenge, simply click on the **Issues** tab above, open a **New Issue**, and paste your mathematical formulation. Every submission will be time-stamped automatically.
+To enter the challenge, simply click on the **Issues** tab above, open a **New Issue**, and paste your mathematical formulation or talk in Discussions. Every submission will be time-stamped automatically.
