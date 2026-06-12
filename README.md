@@ -44,3 +44,11 @@ $$F(n) = \sup \{ \beta \in \text{On} \mid \beta \text{ is } \Delta_1^1\text{-def
 ## 📩 How to Submit
 Since I cannot use the Fandom mainspace, all entries must be submitted through this repository. 
 To enter the challenge, simply click on the **Issues** tab above, open a **New Issue**, and paste your mathematical formulation or talk in Discussions. Every submission will be time-stamped automatically.
+## 🔍 Keywords & Mathematical Context (SEO Index)
+
+This repository is dedicated to the study of extreme growth rates, large ordinals, and foundational set theory. If you are researching any of the following topics, you are welcome to participate or discuss them in our **Discussions** tab:
+
+* **Fast-Growing Hierarchies:** Bounding functions beyond the Ackermann function, Conway chained arrow notation, and TREE(3).
+* **Descriptive Set Theory:** Countable stable ordinals, Church-Kleene ordinal ($\omega_1^{CK}$), and $\Sigma_1$-elementary substructures ($L_{\alpha} \prec_{\Sigma_1} L_{\omega_1^{CK}}$).
+* **Generalized Computability:** Infinite Time Turing Machines (ITTMs), halting probabilities, and $\Delta_1^1$-definability in Gödel's Constructible Hierarchy ($L$).
+* **Googology Tournaments:** Formal alternatives to Berry's Paradox, avoiding informal oracles, and establishing rigid growth benchmarks under ZFC axioms.
